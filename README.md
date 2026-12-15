@@ -1,4 +1,16 @@
+<div align="center">
+
 # James O'Brien
+
+`Software Development` · `Networking` · `Data Centre Operations`
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292f?style=for-the-badge&logo=githubpages&logoColor=white)](https://james1obrien.github.io/) [![Email](https://img.shields.io/badge/Contact-24292f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jamesobrien0923@gmail.com)
+
+</div>
+
+---
+
+## About me
 
 I've had an interest in computers and technology from a young age, starting out with game modding and setting up game servers before getting into video editing, 3D rendering with Blender and eventually software development.
 
@@ -6,13 +18,11 @@ Over the years, I've been involved in collaborative projects across UI/UX design
 
 I'm currently studying Data Centre Operations, with the aim of pursuing a career in data centre infrastructure.
 
-[Portfolio](https://james1obrien.github.io/) · [Email](mailto:jamesobrien0923@gmail.com)
-
 ## Programming and education
 
 I taught myself Python and software development fundamentals through YouTube tutorials and personal projects. I continued learning Python, exploring AI tools and completed CMIT's Python Essentials / Software Engineering beginner course.
 
-## Where I'm going now
+## Data Centre Operations
 
 The programme covers technical theory, practical labs and preparation for industry work experience.
 
@@ -26,7 +36,9 @@ The programme covers technical theory, practical labs and preparation for indust
 | Professional development | Technical documentation, teamwork, career preparation and preparation for industry work experience. |
 | Cisco certification preparation | Building foundational networking and support knowledge towards the Cisco Certified Support Technician (CCST) certification. |
 
-## Technologies & areas of experience
+---
+
+## Technologies & tools
 
 **Software and web development**
 
@@ -45,7 +57,9 @@ The programme covers technical theory, practical labs and preparation for indust
 
 Technologies I've used or am currently learning.
 
-## Projects and technical labs
+---
+
+## Projects & technical labs
 
 | Project | Description |
 | --- | --- |
@@ -66,7 +80,9 @@ I also maintain forks of existing projects to study real-world configurations an
 - [JimsGarage](https://github.com/JaMeS1OBrieN/JimsGarage) — Docker Compose, homelabs and self-hosted services.
 - [FRR-LabNet](https://github.com/JaMeS1OBrieN/FRR-LabNet) — Linux networking, FRRouting and OSPF lab environments.
 
-## My personal setup
+---
+
+## My workstation
 
 I also enjoy PC hardware and understanding how the individual components of a system work together.
 
@@ -80,4 +96,8 @@ I also enjoy PC hardware and understanding how the individual components of a sy
 
 ---
 
-**Contact:** [jamesobrien0923@gmail.com](mailto:jamesobrien0923@gmail.com)
+<div align="center">
+
+[Portfolio](https://james1obrien.github.io/) · [GitHub](https://github.com/JaMeS1OBrieN)
+
+</div>
