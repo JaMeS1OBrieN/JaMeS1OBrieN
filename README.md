@@ -1,30 +1,20 @@
-# Hey, I'm James O'Brien
+# James O'Brien
 
-**Software development · Data centre infrastructure · AI**
+I've had an interest in computers and technology from a young age, starting out with game modding and setting up game servers before getting into video editing, 3D rendering with Blender and eventually software development.
 
-I'm from Ireland and I've been interested in technology since I was around ten. Most of what I've learned started with curiosity, experimenting with things myself and wanting to understand how they actually worked.
+Over the years, I've been involved in collaborative projects across UI/UX design, backend web development and 3D game development. A lot of my experience has come from self-directed learning, experimenting with different technologies and working alongside other developers.
+
+I'm currently studying Data Centre Operations at DIFE in collaboration with AWS, with the aim of pursuing a career in data centre infrastructure and eventually specialising in AI infrastructure engineering.
 
 [Portfolio](https://james1obrien.github.io/) · [Email](mailto:jamesobrien0923@gmail.com)
 
-## How I got into technology
+## Programming and education
 
-I started out modifying games and setting up game servers. I enjoyed being able to change how a game worked, configure a server and create something that other people could use. It was my first introduction to the technical side of computing.
-
-From there, I got into video editing and experimented with 3D modelling and rendering in Blender. That introduced me to the creative side of technology and gave me an appreciation for how things look, feel and function.
-
-I eventually became interested in programming and began teaching myself Python and software development fundamentals through YouTube tutorials and independent projects. Rather than just following tutorials, I wanted to understand the logic behind the code and use it to build things of my own.
-
-Over time, I got involved in collaborative projects across a range of areas, including UI/UX design, backend web development and 3D game development. Working with other people gave me exposure to different parts of development and helped me understand how individual contributions come together to form a larger project.
-
-I decided to keep pursuing Python, explore AI tools and build on my self-taught experience by completing CMIT's Python Essentials / Software Engineering beginner course.
+I taught myself Python and software development fundamentals through YouTube tutorials and personal projects. I continued learning Python, exploring AI tools and completed CMIT's Python Essentials / Software Engineering beginner course.
 
 ## Where I'm going now
 
-I'm currently attending a Data Centre Operations programme at Drogheda Institute of Further Education (DIFE), in collaboration with Amazon Web Services (AWS).
-
-I've spent years exploring what can be built with software. Now I want to understand the infrastructure that makes it possible, from the hardware inside a server to the networks connecting thousands of systems together.
-
-The programme combines technical theory, practical labs and preparation for working in a data centre environment.
+The programme covers technical theory, practical labs and preparation for industry work experience.
 
 | Area | What I'm learning |
 | --- | --- |
@@ -35,10 +25,6 @@ The programme combines technical theory, practical labs and preparation for work
 | AI principles | Foundations of AI and its application to data centre operations, as planned in the programme. |
 | Professional development | Technical documentation, teamwork, career preparation and preparation for industry work experience. |
 | Cisco certification preparation | Building foundational networking and support knowledge towards the Cisco Certified Support Technician (CCST) certification. |
-
-My immediate goal is to begin a career as a data centre technician, develop practical experience working with production infrastructure and become confident in diagnosing and resolving technical problems.
-
-Longer term, I'm interested in AI infrastructure engineering and the systems required to deploy, operate and scale AI workloads. I want to bring my background in software development together with a strong understanding of Linux, networking, hardware and automation.
 
 ## Technologies & areas of experience
 
@@ -57,7 +43,7 @@ Longer term, I'm interested in AI infrastructure engineering and the systems req
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 
-These are technologies I've worked with or am actively learning, rather than a list of things I claim to have mastered.
+Technologies I've used or am currently learning.
 
 ## Projects and technical labs
 
@@ -93,7 +79,5 @@ I also enjoy PC hardware and understanding how the individual components of a sy
 | Storage | 2 TB Crucial SSD |
 
 ---
-
-I'm still early in my career, but technology has been a part of my life for years. My interests have changed as I've learned more, and I want to keep building on that experience rather than limit myself to one area of computing.
 
 **Contact:** [jamesobrien0923@gmail.com](mailto:jamesobrien0923@gmail.com)
