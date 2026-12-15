@@ -2,8 +2,6 @@
 
 # James O'Brien
 
-`Software Development` · `Networking` · `Data Centre Operations`
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292f?style=for-the-badge&logo=githubpages&logoColor=white)](https://james1obrien.github.io/) [![Email](https://img.shields.io/badge/Contact-24292f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jamesobrien0923@gmail.com)
 
 </div>
