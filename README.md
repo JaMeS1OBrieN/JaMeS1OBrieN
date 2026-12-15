@@ -4,7 +4,7 @@ I've had an interest in computers and technology from a young age, starting out 
 
 Over the years, I've been involved in collaborative projects across UI/UX design, backend web development and 3D game development. A lot of my experience has come from self-directed learning, experimenting with different technologies and working alongside other developers.
 
-I'm currently studying Data Centre Operations, with the aim of pursuing a career in data centre infrastructure and eventually specialising in AI infrastructure engineering.
+I'm currently studying Data Centre Operations, with the aim of pursuing a career in data centre infrastructure.
 
 [Portfolio](https://james1obrien.github.io/) · [Email](mailto:jamesobrien0923@gmail.com)
 
